@@ -184,5 +184,5 @@ Distributed under the MIT License. See `LICENSE` for more information.
 
 ---
 <div align="center">
-  <b>Developed by [Your Name]</b> • <a href="mailto:your.email@example.com">Contact Me</a> • <a href="https://linkedin.com/in/yourprofile">LinkedIn</a>
+  <b>Developed by [Himanshu kumar singh]</b> 
 </div>
